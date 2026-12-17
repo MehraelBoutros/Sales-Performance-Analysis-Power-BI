@@ -140,3 +140,18 @@ Analyzed:
 ## Conclusion
 
 This project demonstrates the process of transforming raw sales data into structured information, interactive visualizations, business insights, and recommendations that support data-driven decision-making.
+
+
+## Dashboard Preview
+
+### 1. Sales Performance Overview
+
+![Sales Overview](screenshots/sales-overview.png)
+
+### 2. Sales Trends & Time Analysis
+
+![Sales Trends](screenshots/sales-trends.png)
+
+### 3. Customer & Pricing Analysis
+
+![Customer Pricing](screenshots/customer-pricing.png)
