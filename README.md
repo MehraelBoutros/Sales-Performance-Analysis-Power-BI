@@ -145,10 +145,10 @@ This project demonstrates the process of transforming raw sales data into struct
 ## Dashboard Preview
 
 ### Sales Performance Overview
-![Sales Overview](./screenshots/sales-overview.png)
+<img src="./screenshots/sales-overview.png.png" width="800">
 
 ### Sales Trends & Time Analysis
-![Sales Trends](./screenshots/sales-trends.png)
+<img src="./screenshots/sales-trends.png.png" width="800">
 
 ### Customer & Pricing Analysis
-![Customer Pricing](./screenshots/customer-pricing.png)
+<img src="./screenshots/customer-pricing.png.png" width="800">
